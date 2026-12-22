@@ -9,12 +9,12 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@fontsource-variable/geologica": "^5.2.0",
+    "@fontsource-variable/geologica": "^5.3.1",
     "@tailwindcss/vite": "^4.3.5",
     "@tauri-apps/api": "^2",
     "@tauri-apps/plugin-process": "^2.4.0",
-    "motion-v": "^2.13.0",
-    "pinia": "^4.1.0",
+    "motion-v": "^2.14.1",
+    "pinia": "^4.1.1",
     "tailwindcss": "^4.3.5",
     "vue": "^3.5",
     "vue-i18n": "^11"
