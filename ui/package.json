@@ -13,8 +13,8 @@
     "@tailwindcss/vite": "^4.3.5",
     "@tauri-apps/api": "^2",
     "@tauri-apps/plugin-process": "^2.4.0",
-    "motion-v": "^2.13.0",
-    "pinia": "^4.1.0",
+    "motion-v": "^2.15.0",
+    "pinia": "^4.1.1",
     "tailwindcss": "^4.3.5",
     "vue": "^3.5",
     "vue-i18n": "^11"
